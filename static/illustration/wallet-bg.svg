@@ -1,0 +1,72 @@
+<svg
+    width="260"
+    height="96"
+    viewBox="0 0 260 96"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <rect width="260" height="96" fill="url(#paint0_linear_2130_12051)" />
+    <g opacity="0.7">
+      <mask
+        id="mask0_2130_12051"
+        style="mask-type: alpha"
+        maskUnits="userSpaceOnUse"
+        x="54"
+        y="0"
+        width="206"
+        height="96"
+      >
+        <path
+          d="M54 10C54 4.47716 58.4772 0 64 0H250C255.523 0 260 4.47715 260 10V86C260 91.5229 255.523 96 250 96H64C58.4772 96 54 91.5229 54 86V10Z"
+          fill="white"
+        />
+      </mask>
+      <g mask="url(#mask0_2130_12051)">
+        <path
+          d="M190.326 53.2514C205.512 28.6656 233.657 24.7879 251.881 26.2781C256.636 26.667 260 30.8246 260 35.596V85.9797C260 91.5105 255.51 95.9909 249.98 95.9797L13 95.5C13 84.0602 27.3402 77.6231 61.1015 76.6283C94.8628 75.6336 168.206 89.0629 190.326 53.2514Z"
+          fill="url(#paint1_linear_2130_12051)"
+          fill-opacity="0.25"
+        />
+        <path
+          d="M238.86 41.3047C249.588 12.7056 255.083 3.70275 257.744 1.04152C258.986 -0.20016 260 1.17467 260 2.93061V96L16 95.9999C16 77.2009 58.3325 52.2738 92.0254 50.6391C125.718 49.0044 216.786 100.154 238.86 41.3047Z"
+          fill="url(#paint2_linear_2130_12051)"
+          fill-opacity="0.25"
+        />
+      </g>
+    </g>
+    <defs>
+      <linearGradient
+        id="paint0_linear_2130_12051"
+        x1="-2.94912e-06"
+        y1="6.72"
+        x2="77.427"
+        y2="168.188"
+        gradientUnits="userSpaceOnUse"
+      >
+        <stop stop-color="#494D83" />
+        <stop offset="1" stop-color="#373A63" />
+      </linearGradient>
+      <linearGradient
+        id="paint1_linear_2130_12051"
+        x1="262.505"
+        y1="84.125"
+        x2="72.1242"
+        y2="46.9356"
+        gradientUnits="userSpaceOnUse"
+      >
+        <stop stop-color="#BB6CF9" stop-opacity="0.5" />
+        <stop offset="0.875" stop-color="#FBE7FE" stop-opacity="0" />
+      </linearGradient>
+      <linearGradient
+        id="paint2_linear_2130_12051"
+        x1="296"
+        y1="78.4623"
+        x2="101.545"
+        y2="55.1664"
+        gradientUnits="userSpaceOnUse"
+      >
+        <stop stop-color="#BB6CF9" stop-opacity="0.5" />
+        <stop offset="0.875" stop-color="#FBE7FE" stop-opacity="0" />
+      </linearGradient>
+    </defs>
+</svg>

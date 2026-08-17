@@ -1,0 +1,10 @@
+API_URL=https://api.serv.dev.doyanrebahan.com/api/v1
+CAPTCHA_URL=https://captcha.doyanrebahan.com
+DOYAN_REBAHAN_URL=https://dev.doyanrebahan.com
+KUNCI_ID_URL=https://acc.dev.doyanrebahan.com
+API_KUNCI_ID_URL=https://acc.serv.dev.doyanrebahan.com/api/v1
+EXCLUDE_ROUTES = 
+// diisi routes yang gamau dimunculin di sitemap
+WEB_URL=http://localhost:3000/ 
+//kalo di dev diubah jadi ini --> WEB_URL=https://dev.doyanrebahan.com/
+//kalo di prod diubah jadi ini --> WEB_URL=https://doyanrebahan.com/
